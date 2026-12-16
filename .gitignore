@@ -1,0 +1,16 @@
+# Runtime data (keep the folder, not the contents)
+data/*.json
+data/*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+venv/
